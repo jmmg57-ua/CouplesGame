@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Parejas - Inteligencia de Datos | Cloud Levante x IONOS</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<div class="header">
+			<div class="container">
+				<div class="logos">
+					<div class="logo logo-cl">
+						<img src="css/imgs/logoCL.png" alt="Cloud Levante" />
+					</div>
+					<div class="logo logo-ionos">
+						<img src="css/imgs/LOGO_IONOS_White_RGB.png" alt="IONOS" />
+					</div>
+				</div>
+				<h1>Juego de Parejas</h1>
+				<p class="subtitle">Sello Inteligencia de Datos</p>
+			</div>
+		</div>
+
+		<div class="settings">
+			<div class="container">
+				<div class="stat">
+					<span class="stat-label">Movimientos</span>
+					<span class="stat-value moves">0</span>
+				</div>
+				<div class="stat">
+					<span class="stat-label">Tiempo</span>
+					<span class="stat-value time">0</span>
+				</div>
+				<div class="stat">
+					<span class="stat-label">Mejor Puntuaci&oacute;n</span>
+					<span class="stat-value best--score">-</span>
+				</div>
+				<div class="stat">
+					<span class="stat-label">Mejor Tiempo</span>
+					<span class="stat-value best--time">-</span>
+				</div>
+			</div>
+		</div>
+
+		<div class="game">
+			<div class="container" id="game-grid">
+				<!-- Las 16 tarjetas se generan dinámicamente por JS -->
+			</div>
+		</div>
+
+		<div class="footer">
+			<div class="container">
+				<button class="btn-restart">Reiniciar</button>
+			</div>
+		</div>
+
+		<div class="done hidden">
+			<div class="overlay"></div>
+			<div class="container">
+				<div class="done-badge">
+					<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+						<circle cx="40" cy="40" r="38" fill="#FF8C00" stroke="#003B7E" stroke-width="3"/>
+						<path d="M22 42 L34 54 L58 28" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+				</div>
+				<h1>¡Conseguiste tu sello!</h1>
+				<p class="done-subtitle">Sello Inteligencia de Datos</p>
+				<p>Movimientos: <span class="tot-moves"></span></p>
+				<p>Tiempo: <span class="tot-time"></span>s</p>
+				<button class="btn-again again">Jugar de nuevo</button>
+			</div>
+		</div>
+
+		<script src="main.js"></script>
+	</body>
+</html>
